@@ -1,0 +1,13 @@
+[project]
+name = "comfyui-jpg-metadata"
+description = "Save and restore ComfyUI workflows from JPEG images via EXIF UserComment metadata."
+version = "1.0.0"
+license = "MIT"
+
+[project.urls]
+Repository = "https://github.com/YOUR_USERNAME/ComfyUI-JPG-Metadata"
+
+[tool.comfy]
+PublisherId = ""
+DisplayName = "ComfyUI-JPG-Metadata"
+Icon = ""
