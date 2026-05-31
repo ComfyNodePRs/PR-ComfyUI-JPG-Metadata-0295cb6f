@@ -5,9 +5,9 @@ version = "1.0.0"
 license = "MIT"
 
 [project.urls]
-Repository = "https://github.com/YOUR_USERNAME/ComfyUI-JPG-Metadata"
+Repository = "https://github.com/Amarillys/ComfyUI-JPG-Metadata"
 
 [tool.comfy]
-PublisherId = ""
+PublisherId = "amarillys"
 DisplayName = "ComfyUI-JPG-Metadata"
 Icon = ""
