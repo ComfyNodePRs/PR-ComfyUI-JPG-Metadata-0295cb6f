@@ -1,8 +1,12 @@
 # ComfyUI-JPG-Metadata
 
+Save you storage!
+
 Save and restore ComfyUI workflows from JPEG images via EXIF UserComment metadata.
 
-Made by GLM-5.1
+Now you can save and drag jpg image to comfyui to load workflow directly.
+
+Also, we provide a tool with gui for you to convert old png images to new jpg with workflow.
 
 ## Why
 
