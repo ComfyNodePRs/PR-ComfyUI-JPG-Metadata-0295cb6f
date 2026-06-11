@@ -1,6 +1,6 @@
 # ComfyUI-JPG-Metadata
 
-Save you storage!
+Save your storage! ( typically 80%-85% )
 
 Save and restore ComfyUI workflows from JPEG images via EXIF UserComment metadata.
 
